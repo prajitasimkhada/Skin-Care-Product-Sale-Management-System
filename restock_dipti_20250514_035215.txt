@@ -1,0 +1,15 @@
+           We Care: Your Skin, Our Priority                
+                        RESTOCK INVOICE                    
+-----------------------------------------------------------
+Supplier: dipti
+Date: 14-5-2025      Time: 3:52:15
+-----------------------------------------------------------
+| Product Name       | Brand       | Qty  | Rate  | Total     |
+-----------------------------------------------------------
+| Vitamin C Serum     | Garnier      | 66   | 1000  | 66000    |
+| Skin Cleanser       | Cetaphil     | 40   | 1500  | 60000    |
+| Sunscreen           | Aqualogica   | 80   | 2310  | 184800   |
+-----------------------------------------------------------
+Total Cost:                                  310800
+-----------------------------------------------------------
+       Thank you for updating the stock!                    
